@@ -1,4 +1,3 @@
-cat << 'EOF' > build.sh
 #!/bin/bash
 set -e
 
@@ -19,5 +18,4 @@ else
     echo "Branch $BRANCH is not configured for Docker Hub push."
     exit 1
 fi
-EOF
 

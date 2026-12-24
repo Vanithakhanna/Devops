@@ -1,0 +1,9 @@
+cat << 'EOF' > docker-compose.yml
+services:
+  react-app:
+    image: vanitha24011/${IMAGE_REPO:-dev}:latest
+    container_name: react-prod-app
+    ports:
+      - "80:80"
+    restart: always
+EOF

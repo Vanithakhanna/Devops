@@ -1,6 +1,5 @@
-cat << 'EOF' > .gitignore
 .git
 *.log
 .DS_Store
-EOF
+
 
